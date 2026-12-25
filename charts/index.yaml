@@ -3,7 +3,7 @@ entries:
   dm-sql-to-falkordb:
   - apiVersion: v2
     appVersion: 1.2.9
-    created: "2026-12-24T10:11:10.674785695Z"
+    created: "2026-12-25T16:26:05.877553445Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: c3c29533f7b21ca3445a142bac0bdd7e862eb28ef8ff7abaa1dc54f608863ad6
@@ -14,7 +14,7 @@ entries:
     version: 1.2.9
   - apiVersion: v2
     appVersion: 1.2.8
-    created: "2026-12-24T10:11:10.674195484Z"
+    created: "2026-12-25T16:26:05.877027524Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 70062e328c54ec098030a84a1e8db788c072fd60bb10707d62d478444da028aa
@@ -25,7 +25,7 @@ entries:
     version: 1.2.8
   - apiVersion: v2
     appVersion: 1.2.7
-    created: "2026-12-24T10:11:10.673732072Z"
+    created: "2026-12-25T16:26:05.876552798Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 344b617423f0cf63f08724f80a284f0d3e76eacb6fde18c0641f404b8adc82e5
@@ -36,7 +36,7 @@ entries:
     version: 1.2.7
   - apiVersion: v2
     appVersion: 1.2.6
-    created: "2026-12-24T10:11:10.673314313Z"
+    created: "2026-12-25T16:26:05.876062179Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 5eea1745a3c35a953396079a7cced7a811e1c07f949e0c280f70d4b827931ff6
@@ -47,7 +47,7 @@ entries:
     version: 1.2.6
   - apiVersion: v2
     appVersion: 1.2.5
-    created: "2026-12-24T10:11:10.672860665Z"
+    created: "2026-12-25T16:26:05.875578109Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: d630db87b94bd8296ac32ce23cb8edf00748667eab418ddd8390cf4706064c1e
@@ -58,7 +58,7 @@ entries:
     version: 1.2.5
   - apiVersion: v2
     appVersion: 1.2.4
-    created: "2026-12-24T10:11:10.672399794Z"
+    created: "2026-12-25T16:26:05.875064115Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 33d8b4bbf4299e86f1811ce212a70dc98a8886648d08a7e009e9d13ea056b073
@@ -69,7 +69,7 @@ entries:
     version: 1.2.4
   - apiVersion: v2
     appVersion: 1.2.3
-    created: "2026-12-24T10:11:10.672095489Z"
+    created: "2026-12-25T16:26:05.874748906Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 004f216289c50adf66565d26386b7fa16e22c034fd57d875c74d464a1fa3bba8
@@ -80,7 +80,7 @@ entries:
     version: 1.2.3
   - apiVersion: v2
     appVersion: 1.2.2
-    created: "2026-12-24T10:11:10.671765662Z"
+    created: "2026-12-25T16:26:05.874093422Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: a9448a1e9a5b439a329aff5dddc99555df1c4e47d99f27dc9925f124dd30befc
@@ -91,7 +91,7 @@ entries:
     version: 1.2.2
   - apiVersion: v2
     appVersion: 1.2.1
-    created: "2026-12-24T10:11:10.671390006Z"
+    created: "2026-12-25T16:26:05.873639968Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 0dcdb441551fb63eae35ef16dbdf3d8ad0d024b5d301192d501f7417a9220e7a
@@ -102,7 +102,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: 1.2.0
-    created: "2026-12-24T10:11:10.670569296Z"
+    created: "2026-12-25T16:26:05.873347783Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 58256dfd5f97b01facedb239635b19d901e27fb8bd9fe40faafb96d2ae2a9c64
@@ -113,7 +113,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: 1.1.9
-    created: "2026-12-24T10:11:10.670114807Z"
+    created: "2026-12-25T16:26:05.873039245Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 7452aa1f13394c82fbdfc92db3e4ef8cdb34e4d1cf564f6c898a23368421009a
@@ -124,7 +124,7 @@ entries:
     version: 1.1.9
   - apiVersion: v2
     appVersion: 1.1.8
-    created: "2026-12-24T10:11:10.66978385Z"
+    created: "2026-12-25T16:26:05.872756494Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 30186f065322037f22433fd192b5dd3283eaa8e9875b9fadb67786942c0359f8
@@ -135,7 +135,7 @@ entries:
     version: 1.1.8
   - apiVersion: v2
     appVersion: 1.1.7
-    created: "2026-12-24T10:11:10.669552032Z"
+    created: "2026-12-25T16:26:05.872497209Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 129ba85c5f6c76bba512e6eafa5e38c6163f0f4776e422484633f3c7192f33f7
@@ -146,7 +146,7 @@ entries:
     version: 1.1.7
   - apiVersion: v2
     appVersion: 1.1.6
-    created: "2026-12-24T10:11:10.669326868Z"
+    created: "2026-12-25T16:26:05.872220568Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 452b444fe8c767cfa47f514598181560b044182d3955f7adae02b655b92fc3c1
@@ -157,7 +157,7 @@ entries:
     version: 1.1.6
   - apiVersion: v2
     appVersion: 1.1.5
-    created: "2026-12-24T10:11:10.669087413Z"
+    created: "2026-12-25T16:26:05.871948123Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: f2adbef4907d28fa4ce8a1182043525597f1828f61ed7f37e620a8fd780804dc
@@ -168,7 +168,7 @@ entries:
     version: 1.1.5
   - apiVersion: v2
     appVersion: 1.1.4
-    created: "2026-12-24T10:11:10.668836021Z"
+    created: "2026-12-25T16:26:05.871668567Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 6b5dc587fc82d229e923a6b9c6ca2dcf39cb6d9ec19de0423ffe91466ffa45d5
@@ -179,7 +179,7 @@ entries:
     version: 1.1.4
   - apiVersion: v2
     appVersion: 1.1.3
-    created: "2026-12-24T10:11:10.668596339Z"
+    created: "2026-12-25T16:26:05.871389552Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: d10e051c3c76780a0026d3d27f91e4439199a516652b2c1b3a5bee487d0b9691
@@ -190,7 +190,7 @@ entries:
     version: 1.1.3
   - apiVersion: v2
     appVersion: 1.1.2
-    created: "2026-12-24T10:11:10.668344603Z"
+    created: "2026-12-25T16:26:05.871030048Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 45734042dda3708200e1f03d414759ec5421616926af7bf68bb2b8a4434561f3
@@ -201,7 +201,7 @@ entries:
     version: 1.1.2
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-24T10:11:10.668056836Z"
+    created: "2026-12-25T16:26:05.870692866Z"
     description: Single control-plane multi-tool deployment for SQL-to-FalkorDB migration
       workloads.
     digest: 2d6b2a287fc16acdcbf841614a25e54675f68cec18d9cfceb4f2b0c0754af198
@@ -212,8 +212,29 @@ entries:
     version: 0.1.0
   falkordb-browser:
   - apiVersion: v2
+    appVersion: 2.9.6
+    created: "2026-12-25T16:26:05.902762346Z"
+    description: A Helm chart for deploying FalkorDB Browser to Kubernetes
+    digest: 4f87077615c6fb27985f293612e3bb6cf0231cf893a85032c1c74e8818965c8d
+    home: https://github.com/FalkorDB/falkordb-browser
+    keywords:
+    - falkordb
+    - browser
+    - graph
+    - database
+    maintainers:
+    - name: FalkorDB
+      url: https://www.falkordb.com
+    name: falkordb-browser
+    sources:
+    - https://github.com/FalkorDB/falkordb-browser
+    type: application
+    urls:
+    - https://falkordb.github.io/helm-charts/falkordb-browser-2.9.6.tgz
+    version: 2.9.6
+  - apiVersion: v2
     appVersion: 2.9.5
-    created: "2026-12-24T10:11:10.697538902Z"
+    created: "2026-12-25T16:26:05.902075375Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 41ced7a80d03baca1e19ca0ad3eb2a8a20e41b8ab4acd9da7483e2124d706190
     home: https://github.com/FalkorDB/falkordb-browser
@@ -234,7 +255,7 @@ entries:
     version: 2.9.5
   - apiVersion: v2
     appVersion: 2.9.4
-    created: "2026-12-24T10:11:10.69689962Z"
+    created: "2026-12-25T16:26:05.901416386Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: ff7cfb5ab6a414f5794569275a24ed9146b314c87d904b9f3a8db13ac9b52d91
     home: https://github.com/FalkorDB/falkordb-browser
@@ -255,7 +276,7 @@ entries:
     version: 2.9.4
   - apiVersion: v2
     appVersion: 2.9.3
-    created: "2026-12-24T10:11:10.696292782Z"
+    created: "2026-12-25T16:26:05.900761682Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 423523d20510c84ad9e457837b8278bc9b69f68dbe1327783eb2f58949960945
     home: https://github.com/FalkorDB/falkordb-browser
@@ -276,7 +297,7 @@ entries:
     version: 2.9.3
   - apiVersion: v2
     appVersion: 2.9.2
-    created: "2026-12-24T10:11:10.695668476Z"
+    created: "2026-12-25T16:26:05.900108771Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 53f03da55d4d10730571386442ae6e285940592ff0c2c473cf7c8039cdf89b33
     home: https://github.com/FalkorDB/falkordb-browser
@@ -297,7 +318,7 @@ entries:
     version: 2.9.2
   - apiVersion: v2
     appVersion: 2.9.0
-    created: "2026-12-24T10:11:10.694998674Z"
+    created: "2026-12-25T16:26:05.899449371Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: e01c271a05e87ae58eb8e5b0197c400e947a10a4f0d23279677c5d677b77856d
     home: https://github.com/FalkorDB/falkordb-browser
@@ -318,7 +339,7 @@ entries:
     version: 2.9.0
   - apiVersion: v2
     appVersion: 2.8.0
-    created: "2026-12-24T10:11:10.694213778Z"
+    created: "2026-12-25T16:26:05.898703883Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: b01971bef36599de067c7a7c52ec33f668dbd8d8305d9bfcf2655643a19d48ec
     home: https://github.com/FalkorDB/falkordb-browser
@@ -339,7 +360,7 @@ entries:
     version: 2.8.0
   - apiVersion: v2
     appVersion: 2.7.3
-    created: "2026-12-24T10:11:10.693616912Z"
+    created: "2026-12-25T16:26:05.897905997Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 3e52ba1a0f4deb90f3052607af2763624163de984200f40e0ef82d44e8141de4
     home: https://github.com/FalkorDB/falkordb-browser
@@ -360,7 +381,7 @@ entries:
     version: 2.7.3
   - apiVersion: v2
     appVersion: 2.7.2
-    created: "2026-12-24T10:11:10.693013165Z"
+    created: "2026-12-25T16:26:05.896763379Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: f735327f9ffc2196197a8ba4a488061346b38f251f3bc3976abf3b2e1526d49f
     home: https://github.com/FalkorDB/falkordb-browser
@@ -381,7 +402,7 @@ entries:
     version: 2.7.2
   - apiVersion: v2
     appVersion: 2.7.1
-    created: "2026-12-24T10:11:10.692397252Z"
+    created: "2026-12-25T16:26:05.895944151Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: dc5624bf2acf385ab1df4e0cfeb36f84c95123c0f6a7cfcffe9459e9bc6895c6
     home: https://github.com/FalkorDB/falkordb-browser
@@ -402,7 +423,7 @@ entries:
     version: 2.7.1
   - apiVersion: v2
     appVersion: 2.7.0
-    created: "2026-12-24T10:11:10.691186555Z"
+    created: "2026-12-25T16:26:05.895313623Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: a7b740a61f5c882b2f1bc61b8a0c8ae7848743613db90102ad33e8a9961fc8c0
     home: https://github.com/FalkorDB/falkordb-browser
@@ -423,7 +444,7 @@ entries:
     version: 2.7.0
   - apiVersion: v2
     appVersion: 2.6.2
-    created: "2026-12-24T10:11:10.69061828Z"
+    created: "2026-12-25T16:26:05.894676606Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: b6e37e0ffb5902dbe9f39bf48fd20a535b6b46bd7d2e581ef7455be88b9be436
     home: https://github.com/FalkorDB/falkordb-browser
@@ -444,7 +465,7 @@ entries:
     version: 2.6.2
   - apiVersion: v2
     appVersion: 2.6.1
-    created: "2026-12-24T10:11:10.69006975Z"
+    created: "2026-12-25T16:26:05.894031547Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 5d11e50448c4b59aeda214224e814e974bf8dd9cb945020125ba1db042411c2c
     home: https://github.com/FalkorDB/falkordb-browser
@@ -465,7 +486,7 @@ entries:
     version: 2.6.1
   - apiVersion: v2
     appVersion: 2.6.0
-    created: "2026-12-24T10:11:10.689497137Z"
+    created: "2026-12-25T16:26:05.893404686Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 38d194751de8aaedc4db09e5add2f772f8da0f179e0ca617318ee1a2cce4a43c
     home: https://github.com/FalkorDB/falkordb-browser
@@ -486,7 +507,7 @@ entries:
     version: 2.6.0
   - apiVersion: v2
     appVersion: 2.5.3
-    created: "2026-12-24T10:11:10.688907907Z"
+    created: "2026-12-25T16:26:05.892659688Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 06c88c16d6a875b22f9a27c57952eb9c02a354e11e32150297efe8b3f51a3a2c
     home: https://github.com/FalkorDB/falkordb-browser
@@ -507,7 +528,7 @@ entries:
     version: 2.5.3
   - apiVersion: v2
     appVersion: 2.5.2
-    created: "2026-12-24T10:11:10.688479573Z"
+    created: "2026-12-25T16:26:05.891946708Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 5322b8440dce986a6a567d28236a1ed2dbed3d2be1b1dc0a4675f9a798a570ba
     home: https://github.com/FalkorDB/falkordb-browser
@@ -528,7 +549,7 @@ entries:
     version: 2.5.2
   - apiVersion: v2
     appVersion: 2.5.1
-    created: "2026-12-24T10:11:10.688004811Z"
+    created: "2026-12-25T16:26:05.891439664Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 1c7290f20b507922fe68eabc531d6a421a880ab4c0f5cb20a586913e42dacd56
     home: https://github.com/FalkorDB/falkordb-browser
@@ -549,7 +570,7 @@ entries:
     version: 2.5.1
   - apiVersion: v2
     appVersion: 2.5.0
-    created: "2026-12-24T10:11:10.687532545Z"
+    created: "2026-12-25T16:26:05.89085814Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: bb2c33ec9f08631e25b674e16c4a06648937ec9ce1bf78cef2bd4349ee6c5412
     home: https://github.com/FalkorDB/falkordb-browser
@@ -570,7 +591,7 @@ entries:
     version: 2.5.0
   - apiVersion: v2
     appVersion: 2.4.0
-    created: "2026-12-24T10:11:10.686708463Z"
+    created: "2026-12-25T16:26:05.889888418Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 5f09d05882bf7ebe97d0ae94870196da5fb655bdc8f18b124d4c7389e2c4ce70
     home: https://github.com/FalkorDB/falkordb-browser
@@ -591,7 +612,7 @@ entries:
     version: 2.4.0
   - apiVersion: v2
     appVersion: 2.3.2
-    created: "2026-12-24T10:11:10.68597131Z"
+    created: "2026-12-25T16:26:05.889422415Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 09d7174a421139cd95fba50903a21611d1c7547810d9d85a89225820df6c5443
     home: https://github.com/FalkorDB/falkordb-browser
@@ -612,7 +633,7 @@ entries:
     version: 2.3.2
   - apiVersion: v2
     appVersion: 2.3.1
-    created: "2026-12-24T10:11:10.685586598Z"
+    created: "2026-12-25T16:26:05.888949292Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: c5f83ee7716bd206a562d0c3c20250aa406599eb03addb11e1d55e22213dab6e
     home: https://github.com/FalkorDB/falkordb-browser
@@ -633,7 +654,7 @@ entries:
     version: 2.3.1
   - apiVersion: v2
     appVersion: 2.0.10
-    created: "2026-12-24T10:11:10.681718321Z"
+    created: "2026-12-25T16:26:05.884303004Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 0c0646e7e80e39936ad68d60236ba29c3dbc242d1940a25ea22cee79dd57d3ef
     home: https://github.com/FalkorDB/falkordb-browser
@@ -654,7 +675,7 @@ entries:
     version: 2.0.10
   - apiVersion: v2
     appVersion: 2.0.9
-    created: "2026-12-24T10:11:10.685191824Z"
+    created: "2026-12-25T16:26:05.888458762Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 37d8bf6997d1b32040e47647e2575903ad250729ec6526bb498f0067eda863f1
     home: https://github.com/FalkorDB/falkordb-browser
@@ -675,7 +696,7 @@ entries:
     version: 2.0.9
   - apiVersion: v2
     appVersion: 2.0.8
-    created: "2026-12-24T10:11:10.684745398Z"
+    created: "2026-12-25T16:26:05.888014041Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 3e75cecfd347623e5f8cb745c2fa1f4c488fd79f971971a641b388bd7a6e06d3
     home: https://github.com/FalkorDB/falkordb-browser
@@ -696,7 +717,7 @@ entries:
     version: 2.0.8
   - apiVersion: v2
     appVersion: 2.0.7
-    created: "2026-12-24T10:11:10.68438853Z"
+    created: "2026-12-25T16:26:05.887605384Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 9ec090df153165d71dbff471aaa6f81cefbe3e9f7339623a36e0ece103840a09
     home: https://github.com/FalkorDB/falkordb-browser
@@ -717,7 +738,7 @@ entries:
     version: 2.0.7
   - apiVersion: v2
     appVersion: 2.0.6
-    created: "2026-12-24T10:11:10.684006502Z"
+    created: "2026-12-25T16:26:05.88716587Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: c12b911053419d639b3e6d6b2b28d3e5ddd83c63c37f2f18f74e07ffd7a41fe1
     home: https://github.com/FalkorDB/falkordb-browser
@@ -738,7 +759,7 @@ entries:
     version: 2.0.6
   - apiVersion: v2
     appVersion: 2.0.5
-    created: "2026-12-24T10:11:10.683645854Z"
+    created: "2026-12-25T16:26:05.886752496Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: ca23035be35091f39b7a2c439140072423b41df4d21f4eb189a2a799854a55b8
     home: https://github.com/FalkorDB/falkordb-browser
@@ -759,7 +780,7 @@ entries:
     version: 2.0.5
   - apiVersion: v2
     appVersion: 2.0.4
-    created: "2026-12-24T10:11:10.683277267Z"
+    created: "2026-12-25T16:26:05.886321655Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 025e013209083a4a0a5814e8bc9ffd634c8cef791b21f5be3fedb747262f3621
     home: https://github.com/FalkorDB/falkordb-browser
@@ -780,7 +801,7 @@ entries:
     version: 2.0.4
   - apiVersion: v2
     appVersion: 2.0.3
-    created: "2026-12-24T10:11:10.682854393Z"
+    created: "2026-12-25T16:26:05.885707933Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 5072cb5ac43dd8f16112a95135caa70049ad73201cd4ed68dc641b1ca52edf74
     home: https://github.com/FalkorDB/falkordb-browser
@@ -801,7 +822,7 @@ entries:
     version: 2.0.3
   - apiVersion: v2
     appVersion: 2.0.2
-    created: "2026-12-24T10:11:10.682424223Z"
+    created: "2026-12-25T16:26:05.885133319Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 6663dbade3115da04843843a6de2ef616982a514d6b59912e68708b6ead0b59e
     home: https://github.com/FalkorDB/falkordb-browser
@@ -822,7 +843,7 @@ entries:
     version: 2.0.2
   - apiVersion: v2
     appVersion: 2.0.1
-    created: "2026-12-24T10:11:10.680920441Z"
+    created: "2026-12-25T16:26:05.88384254Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 69f8e50d1ee1e45a7b79e17423799f640f80c92cf1dea894245debcedf644b58
     home: https://github.com/FalkorDB/falkordb-browser
@@ -843,7 +864,7 @@ entries:
     version: 2.0.1
   - apiVersion: v2
     appVersion: 1.9.4
-    created: "2026-12-24T10:11:10.680562755Z"
+    created: "2026-12-25T16:26:05.88343889Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 72bc3d654902d2c692893ec1ce567a68a41d98d495e44aa0c72232d11f1b4780
     home: https://github.com/FalkorDB/falkordb-browser
@@ -864,7 +885,7 @@ entries:
     version: 1.9.4
   - apiVersion: v2
     appVersion: 1.9.3
-    created: "2026-12-24T10:11:10.680203055Z"
+    created: "2026-12-25T16:26:05.883027178Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: d4a2ef4423d89327aca707f0c9486daf9fbdda06d33a3e8626f441b508eca466
     home: https://github.com/FalkorDB/falkordb-browser
@@ -885,7 +906,7 @@ entries:
     version: 1.9.3
   - apiVersion: v2
     appVersion: 1.9.2
-    created: "2026-12-24T10:11:10.679804377Z"
+    created: "2026-12-25T16:26:05.882625921Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 5cf5f09bbdc53995b85ce7af71cf700ae94e91386995b8a78b879de73f7ab122
     home: https://github.com/FalkorDB/falkordb-browser
@@ -906,7 +927,7 @@ entries:
     version: 1.9.2
   - apiVersion: v2
     appVersion: 1.9.1
-    created: "2026-12-24T10:11:10.679444808Z"
+    created: "2026-12-25T16:26:05.882206437Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 1065c769ae2ce7c6a5d727aa4335214308d4a38a72dea2b6b239bc3dea69bf9a
     home: https://github.com/FalkorDB/falkordb-browser
@@ -927,7 +948,7 @@ entries:
     version: 1.9.1
   - apiVersion: v2
     appVersion: 1.9.0
-    created: "2026-12-24T10:11:10.679086387Z"
+    created: "2026-12-25T16:26:05.881791701Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 83e403d86a57b0a3407a17a6b679108936927212fa9d7e69fac1562f37011a33
     home: https://github.com/FalkorDB/falkordb-browser
@@ -948,7 +969,7 @@ entries:
     version: 1.9.0
   - apiVersion: v2
     appVersion: 1.8.1
-    created: "2026-12-24T10:11:10.67870109Z"
+    created: "2026-12-25T16:26:05.881372197Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 6883a2d224d77571dd3d7676891bdec48c5fd15234d1515e7cf24b634a34a47d
     home: https://github.com/FalkorDB/falkordb-browser
@@ -969,7 +990,7 @@ entries:
     version: 1.8.1
   - apiVersion: v2
     appVersion: 1.8.0
-    created: "2026-12-24T10:11:10.678322118Z"
+    created: "2026-12-25T16:26:05.880879645Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 42cf96f550488b5964fa8f976d90790794770449f40a7152d6f4130c64d9a194
     home: https://github.com/FalkorDB/falkordb-browser
@@ -990,7 +1011,7 @@ entries:
     version: 1.8.0
   - apiVersion: v2
     appVersion: 1.7.3
-    created: "2026-12-24T10:11:10.677932603Z"
+    created: "2026-12-25T16:26:05.880389967Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: b2c2cdfe0ac40b4be41c077836e1f5266244db6eddb33cf6a2e8d83c1d6a4174
     home: https://github.com/FalkorDB/falkordb-browser
@@ -1011,7 +1032,7 @@ entries:
     version: 1.7.3
   - apiVersion: v2
     appVersion: 1.7.2
-    created: "2026-12-24T10:11:10.677546782Z"
+    created: "2026-12-25T16:26:05.879722735Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 4a651fce827c0a1ffa0c25ced0af2e231fefaa6a3e2fa8d56e964fc82f48e684
     home: https://github.com/FalkorDB/falkordb-browser
@@ -1032,7 +1053,7 @@ entries:
     version: 1.7.2
   - apiVersion: v2
     appVersion: 1.7.1
-    created: "2026-12-24T10:11:10.677052254Z"
+    created: "2026-12-25T16:26:05.878946296Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 26067d9c13dfcd615cd79217f8af16d4e07c6637162a86c84c7befa577243941
     home: https://github.com/FalkorDB/falkordb-browser
@@ -1053,7 +1074,7 @@ entries:
     version: 1.7.1
   - apiVersion: v2
     appVersion: 1.7.0
-    created: "2026-12-24T10:11:10.675903669Z"
+    created: "2026-12-25T16:26:05.878540553Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: b8658a2514760a9239c59dc7b8dec3094122ab39ce92a9beacb82f0befbd9c1c
     home: https://github.com/FalkorDB/falkordb-browser
@@ -1074,7 +1095,7 @@ entries:
     version: 1.7.0
   - apiVersion: v2
     appVersion: 1.6.7
-    created: "2026-12-24T10:11:10.675373724Z"
+    created: "2026-12-25T16:26:05.878072637Z"
     description: A Helm chart for deploying FalkorDB Browser to Kubernetes
     digest: 012dbb94ea851effd870584f0267c5155ea0a298d969a74415b863865a3dd907
     home: https://github.com/FalkorDB/falkordb-browser
@@ -1093,4 +1114,4 @@ entries:
     urls:
     - https://falkordb.github.io/helm-charts/falkordb-browser-1.6.7.tgz
     version: 1.6.7
-generated: "2026-12-24T10:11:10.667367565Z"
+generated: "2026-12-25T16:26:05.869893288Z"
